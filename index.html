@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Yeriswamy D V | Medical Device Design &amp; Product Sustaining Engineer</title>
   <meta name="description" content="Yeriswamy D V, Product Sustaining Engineer &amp; Team Lead. Design control, ISO 13485, SolidWorks CAD/API automation, and patient-specific orthopedic implants." />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%A6%B4%3C/text%3E%3C/svg%3E" />
 
-  <!-- Google Fonts: Inter -->
+  <!-- Google Fonts: Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -21,6 +21,7 @@
         extend: {
           fontFamily: {
             sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
           },
           colors: {
             slate: {
@@ -49,48 +50,50 @@
     };
   </script>
 
-  <!-- Minimal Custom Styles for Glassmorphism & Reveal Animations -->
   <style>
     .glass-card {
-      background: rgba(255, 255, 255, 0.72);
+      background: rgba(255, 255, 255, 0.76);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border: 1px solid rgba(148, 163, 184, 0.25);
     }
     .dark .glass-card {
-      background: rgba(15, 23, 42, 0.62);
+      background: rgba(15, 23, 42, 0.66);
       border: 1px solid rgba(148, 163, 184, 0.14);
     }
-
     .gradient-text {
       background: linear-gradient(135deg, #6366f1 0%, #06b6d4 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-
     .gradient-bg {
       background: linear-gradient(135deg, #6366f1 0%, #06b6d4 100%);
     }
-
-    /* Scroll reveal utility */
     .reveal {
       opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translateY(24px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .reveal.active {
       opacity: 1;
       transform: translateY(0);
     }
-
-    /* Subtle grid background */
     .bg-grid {
       background-size: 40px 40px;
       background-image: linear-gradient(to right, rgba(99, 102, 241, 0.05) 1px, transparent 1px),
                         linear-gradient(to bottom, rgba(6, 182, 212, 0.05) 1px, transparent 1px);
     }
+    .bk { fill: rgba(255,255,255,.07); stroke: rgba(255,255,255,.28); }
+    .br { stroke: #22d3ee; fill: none; stroke-linecap: round; }
+    .tb { fill: rgba(255,255,255,.08); stroke: rgba(255,255,255,.28); }
+    .tn { fill: #fff; font: 700 14.5px "Inter",sans-serif; }
+    .ts { fill: #cbd5e1; font: 400 11.5px "Inter",sans-serif; }
+    .bt { fill: #cbd5e1; font: 500 13px "Inter",sans-serif; text-anchor: middle; }
+    .cn { stroke: #22d3ee; stroke-width: 1.6; stroke-dasharray: 4 4; fill: none; }
     dialog::backdrop { background: rgba(5, 12, 24, 0.78); backdrop-filter: blur(4px); }
   </style>
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Yeriswamy D V","jobTitle":"Product Sustaining Engineer","url":"https://yeriswamydv.github.io/","sameAs":["https://www.linkedin.com/in/yeriswamy-dv-b40993158","https://yeriswamydv.github.io/"],"address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"},"knowsAbout":["Design control","ISO 13485","ISO 14971","CAPA","Engineering change management","Patient-specific orthopaedic implants","SolidWorks","SolidWorks API"]}</script>
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased selection:bg-indigo-500/30 selection:text-indigo-200 transition-colors duration-300 overflow-x-hidden">
 
@@ -101,30 +104,25 @@
     <div class="absolute bottom-[-10%] left-[25%] w-72 h-72 sm:w-[24rem] sm:h-[24rem] rounded-full bg-indigo-400/10 dark:bg-indigo-500/15 blur-3xl animate-blob" style="animation-delay: 4s;"></div>
   </div>
 
-  <!-- =========================================
-       1. STICKY NAVIGATION BAR
-  ========================================== -->
+  <!-- 1. STICKY NAVIGATION BAR -->
   <header class="sticky top-0 z-50 w-full glass-card border-x-0 border-t-0 transition-all duration-300">
-    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <!-- Logo -->
-      <a href="#top" class="text-2xl font-extrabold tracking-tight flex items-center gap-0.5 group">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="text-2xl font-extrabold tracking-tight flex items-center gap-0.5 group shrink-0">
         <span class="text-slate-900 dark:text-white group-hover:opacity-90 transition">YD</span><span class="gradient-text">.</span>
       </a>
 
-      <!-- Desktop Navigation Links -->
-      <div class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#about" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">About</a>
-        <a href="#skills" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Skills</a>
-        <a href="#projects" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Projects</a>
+      <div class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#about" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Impact</a>
+        <a href="#design" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Design &amp; CAD</a>
+        <a href="#case-studies" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Case Studies</a>
+        <a href="#quality" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Quality &amp; CAPA</a>
         <a href="#experience" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Experience</a>
-        <a href="#education" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Education</a>
+        <a href="#certs" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Credentials</a>
         <a href="#contact" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Contact</a>
       </div>
 
-      <!-- Actions: Theme Toggle & Mobile Menu Button -->
-      <div class="flex items-center gap-2 sm:gap-3">
-        <!-- Light/Dark Theme Toggle -->
-        <button id="theme-toggle" aria-label="Toggle Light/Dark Mode" class="p-2.5 rounded-xl bg-slate-200/70 dark:bg-slate-800/80 text-slate-700 dark:text-amber-300 hover:ring-2 hover:ring-indigo-500/40 transition-all cursor-pointer">
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <button id="theme-toggle" type="button" aria-label="Toggle Light/Dark Mode" class="p-2.5 rounded-xl bg-slate-200/70 dark:bg-slate-800/80 text-slate-700 dark:text-amber-300 hover:ring-2 hover:ring-indigo-500/40 transition-all cursor-pointer">
           <svg id="sun-icon" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
           </svg>
@@ -133,663 +131,512 @@
           </svg>
         </button>
 
-        <!-- Mobile Menu Button -->
-        <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="md:hidden p-2.5 rounded-xl bg-slate-200/70 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 hover:ring-2 hover:ring-indigo-500/40 transition-all">
+        <button id="mobile-menu-btn" type="button" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 rounded-xl bg-slate-200/70 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 hover:ring-2 hover:ring-indigo-500/40 transition-all">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path id="menu-icon-path" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </button>
       </div>
     </nav>
 
-    <!-- Mobile Dropdown Menu -->
-    <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 pt-2 border-t border-slate-200/60 dark:border-slate-800/80">
-      <div class="flex flex-col space-y-2 text-sm font-medium text-slate-700 dark:text-slate-200">
-        <a href="#about" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">About</a>
-        <a href="#skills" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Skills</a>
-        <a href="#projects" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Projects</a>
-        <a href="#experience" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Experience</a>
-        <a href="#education" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Education</a>
-        <a href="#contact" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Contact</a>
+    <div id="mobile-menu" class="hidden lg:hidden px-4 pb-4 pt-2 border-t border-slate-200/60 dark:border-slate-800/80">
+      <div class="flex flex-col space-y-1.5 text-sm font-medium text-slate-700 dark:text-slate-200">
+        <a href="#about" class="mobile-link px-3 py-2 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Impact &amp; Overview</a>
+        <a href="#design" class="mobile-link px-3 py-2 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Design &amp; CAD</a>
+        <a href="#case-studies" class="mobile-link px-3 py-2 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Case Studies</a>
+        <a href="#quality" class="mobile-link px-3 py-2 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Quality &amp; CAPA</a>
+        <a href="#experience" class="mobile-link px-3 py-2 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Experience</a>
+        <a href="#certs" class="mobile-link px-3 py-2 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Certifications &amp; Education</a>
+        <a href="#contact" class="mobile-link px-3 py-2 rounded-lg hover:bg-indigo-500/10 hover:text-indigo-600 dark:hover:text-cyan-400 transition">Contact</a>
       </div>
     </div>
   </header>
 
   <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
-    <!-- =========================================
-         2. HERO SECTION (Exact Archana Layout)
-    ========================================== -->
-    <section class="min-h-[84vh] flex flex-col justify-center py-16 sm:py-24">
-      <div class="max-w-3xl animate-fade-in-up">
-        <!-- Status Pill -->
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-card text-xs sm:text-sm font-medium text-indigo-600 dark:text-cyan-300 mb-6">
-          <span class="relative flex h-2.5 w-2.5">
-            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
-            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-cyan-500"></span>
-          </span>
-          Open to Product Sustaining, Design &amp; Quality Roles
+    <!-- 2. HERO SECTION -->
+    <section class="min-h-[84vh] flex items-center py-14 sm:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center w-full animate-fade-in-up">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-card text-xs sm:text-sm font-medium text-indigo-600 dark:text-cyan-300 mb-6">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+            </span>
+            Open to Design, Sustaining, Quality &amp; Team Lead Roles
+          </div>
+
+          <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.08] mb-3">
+            Hi, I'm <span class="gradient-text">Yeriswamy D V</span>
+          </h1>
+
+          <h2 class="text-xl sm:text-2xl lg:text-3xl font-bold text-slate-700 dark:text-slate-300 mb-5">
+            Medical Device Design &amp; Product Sustaining Engineer
+          </h2>
+
+          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-2xl mb-7">
+            Designing patient-specific orthopedic implants, surgical jigs, and precision tooling—and driving design transfer, cross-functional sustaining engineering, SolidWorks automation, and <span class="text-slate-900 dark:text-slate-200 font-medium">FDA 21 CFR 820 &amp; ISO 13485</span> compliance.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 mb-8">
+            <a href="Yeriswamy_DV_CV.pdf" download class="px-5 py-3 rounded-xl gradient-bg text-white font-semibold text-sm shadow-lg shadow-indigo-500/25 hover:opacity-95 hover:-translate-y-0.5 transition-all inline-flex items-center gap-2">
+              Download Resume
+            </a>
+            <a href="#case-studies" class="px-5 py-3 rounded-xl glass-card text-slate-800 dark:text-slate-100 font-semibold text-sm hover:border-indigo-500/50 hover:-translate-y-0.5 transition-all">
+              View Case Studies
+            </a>
+            <a href="#contact" class="px-5 py-3 rounded-xl glass-card text-slate-800 dark:text-slate-100 font-semibold text-sm hover:border-cyan-500/50 hover:-translate-y-0.5 transition-all">
+              Contact Me
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 text-xs sm:text-sm">
+            <a href="https://www.linkedin.com/in/yeriswamy-dv-b40993158" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl glass-card text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-cyan-400 transition">
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://yeriswamydv.github.io/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl glass-card text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-cyan-400 transition">
+              <span>Portfolio Hub</span>
+            </a>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl glass-card text-slate-600 dark:text-slate-400 font-mono text-xs">
+              India · EU · UK · AU · NZ · CA · SG · MY
+            </span>
+          </div>
         </div>
 
-        <!-- Greeting -->
-        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4">
-          Hi, I'm <span class="gradient-text">Yeriswamy D V</span>
-        </h1>
-
-        <!-- Role Title -->
-        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-700 dark:text-slate-300 mb-6">
-          Product Sustaining Engineer
-        </h2>
-
-        <!-- Tagline -->
-        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-2xl mb-8">
-          Designing patient-specific orthopedic implants and surgical jigs with <span class="text-slate-900 dark:text-slate-200 font-medium">SolidWorks, Siemens NX, Creo, and VBA automation</span>—leading 16 engineers under FDA 21 CFR Part 820 &amp; ISO 13485.
-        </p>
-
-        <!-- CTA Buttons -->
-        <div class="flex flex-wrap items-center gap-4 mb-10">
-          <a href="#projects" class="px-6 py-3.5 rounded-xl gradient-bg text-white font-semibold text-sm sm:text-base shadow-lg shadow-indigo-500/25 hover:shadow-cyan-500/30 hover:-translate-y-0.5 transition-all inline-flex items-center gap-2">
-            View Projects
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-            </svg>
-          </a>
-          <a href="Yeriswamy_DV_CV.pdf" download class="px-6 py-3.5 rounded-xl glass-card text-slate-800 dark:text-slate-100 font-semibold text-sm sm:text-base hover:border-indigo-500/50 hover:-translate-y-0.5 transition-all inline-flex items-center gap-2">
-            Download CV
-          </a>
-        </div>
-
-        <!-- Quick Contact Icons -->
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="mailto:yerriswamydys18@gmail.com" title="Email Yeriswamy D V" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl glass-card text-sm text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-cyan-400 hover:border-indigo-500/40 transition">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-            </svg>
-            <span class="hidden sm:inline">yerriswamydys18@gmail.com</span>
-            <span class="sm:hidden">Email</span>
-          </a>
-
-          <a href="tel:+917022556720" title="Call Yeriswamy D V" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl glass-card text-sm text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-cyan-400 hover:border-indigo-500/40 transition">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-            </svg>
-            <span class="hidden sm:inline">+91 70225 56720</span>
-            <span class="sm:hidden">Phone</span>
-          </a>
-
-          <a href="https://www.linkedin.com/in/yeriswamy-dv-b40993158" target="_blank" rel="noopener noreferrer" title="LinkedIn Profile" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl glass-card text-sm text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-cyan-400 hover:border-indigo-500/40 transition">
-            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-            </svg>
-            <span>LinkedIn</span>
-          </a>
+        <!-- Sustaining Bridge Diagram Card -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-2xl p-4 sm:p-5 shadow-xl">
+            <svg viewBox="0 0 420 290" role="img" aria-label="The sustaining engineer connects the CAD team, Process team, Manufacturing and QA across the design side and the build and quality side">
+<defs><linearGradient id="grad-pill" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient></defs><path class="bk" d="M0 200H146V280H0Z"/><path class="bk" d="M274 200H420V280H274Z"/>
+<text class="bt" x="73" y="246">Design side</text><text class="bt" x="347" y="246">Build side</text>
+<path class="cn" d="M74 128V200"/><path class="cn" d="M346 128V200"/>
+<path class="cn" d="M142 35C176 35 186 120 186 160"/><path class="cn" d="M142 101C160 101 168 140 168 160"/><path class="cn" d="M278 35C244 35 234 120 234 160"/><path class="cn" d="M278 101C260 101 252 140 252 160"/>
+<path class="br" stroke-width="7" d="M146 200H274"/>
+<rect x="124" y="160" width="172" height="34" rx="17" fill="url(#grad-pill)"/><text x="210" y="183" text-anchor="middle" style="fill:#ffffff;font:700 14px 'Inter',sans-serif">Sustaining Engineer</text>
+<g><rect class="tb" x="6" y="8" width="136" height="54" rx="10"/><text class="tn" x="18" y="31">CAD team</text><text class="ts" x="18" y="50">Tickets, design fixes</text></g>
+<g><rect class="tb" x="6" y="74" width="136" height="54" rx="10"/><text class="tn" x="18" y="97">Process team</text><text class="ts" x="18" y="116">Updates and changes</text></g>
+<g><rect class="tb" x="278" y="8" width="136" height="54" rx="10"/><text class="tn" x="290" y="31">Manufacturing</text><text class="ts" x="290" y="50">Files at release</text></g>
+<g><rect class="tb" x="278" y="74" width="136" height="54" rx="10"/><text class="tn" x="290" y="97">QA</text><text class="ts" x="290" y="116">Issues, corrected docs</text></g>
+</svg>
+            <div class="grid grid-cols-3 gap-2.5 mt-3">
+              <div class="rounded-xl bg-indigo-500/10 dark:bg-indigo-500/15 border border-indigo-500/20 p-2.5 text-center">
+                <span class="block text-xl sm:text-2xl font-bold font-mono text-indigo-600 dark:text-cyan-400">571</span>
+                <span class="text-xs text-slate-600 dark:text-slate-400">JIRA tickets closed</span>
+              </div>
+              <div class="rounded-xl bg-cyan-500/10 dark:bg-cyan-500/15 border border-cyan-500/20 p-2.5 text-center">
+                <span class="block text-xl sm:text-2xl font-bold font-mono text-cyan-600 dark:text-cyan-300">16</span>
+                <span class="text-xs text-slate-600 dark:text-slate-400">Engineers led</span>
+              </div>
+              <div class="rounded-xl bg-indigo-500/10 dark:bg-indigo-500/15 border border-indigo-500/20 p-2.5 text-center">
+                <span class="block text-xl sm:text-2xl font-bold font-mono text-indigo-600 dark:text-cyan-400">4</span>
+                <span class="text-xs text-slate-600 dark:text-slate-400">DCR releases</span>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
+              Bridging CAD &amp; Process engineering with Manufacturing and QA—turning design inputs into validated surgical hardware.
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- =========================================
-         3. ABOUT / SUMMARY SECTION
-    ========================================== -->
-    <section id="about" class="py-20 reveal">
+    <!-- 3. IMPACT & OVERVIEW -->
+    <section id="about" class="py-16 reveal">
       <div class="flex items-center gap-3 mb-8">
         <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">01.</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">About Me</h2>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Executive Impact &amp; Overview</h2>
         <div class="h-px flex-1 bg-slate-300/60 dark:bg-slate-800 ml-2"></div>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <!-- Summary Card -->
-        <div class="lg:col-span-2 glass-card rounded-2xl p-6 sm:p-8 shadow-sm">
-          <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-base sm:text-lg">
-            Product Sustaining Engineer &amp; Team Lead with 6+ years of specialized corporate medical device engineering experience under US FDA 21 CFR Part 820 and ISO 13485 frameworks. I operate at the intersection of 3D CAD product engineering, high-precision tooling fabrication, additive/subtractive manufacturing, and quality assurance—orchestrating Engineering Change workflows (ECR/ECO/DCR), root cause investigations (NCR/CAPA), PFMEA risk mitigations under ISO 14971, and V&amp;V while leading 16 engineers from patient CT scan to validated surgical delivery.
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+        <div class="glass-card rounded-2xl p-5">
+          <div class="text-3xl font-bold font-mono gradient-text mb-1">571</div>
+          <div class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">JIRA bug &amp; improvement tickets triaged, resolved, and verified across CAD, Process, Mfg &amp; QA with zero escapes.</div>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="text-3xl font-bold font-mono gradient-text mb-1">4</div>
+          <div class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Controlled DCR campaigns consolidating multi-part fixes at an average ~2-week release cadence.</div>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="text-3xl font-bold font-mono gradient-text mb-1">16</div>
+          <div class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Engineers led across Initial Process/Segmentation (9) and Implant &amp; PSI Design (7).</div>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="text-3xl font-bold font-mono gradient-text mb-1">100%</div>
+          <div class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Containment integrity: 1 formal CAPA closed and 5+ retrospective containment audits executed.</div>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-6 sm:p-8 space-y-3 text-slate-600 dark:text-slate-300 leading-relaxed">
+        <p>
+          With 6+ years of specialized experience in patient-specific knee, hip, and ankle arthroplasty systems, I operate at the intersection of CAD product engineering, high-precision tooling fabrication, additive/subtractive manufacturing, and medical device quality assurance.
+        </p>
+        <p>
+          My sustaining work spans Engineering Change workflows (ECR, ECO, DCR), root cause investigations (NCR, CAPA, 5-Why, Fishbone, DMAIC), PFMEA/DFMEA risk management under ISO 14971, Design History File (DHF) governance, and Verification &amp; Validation (V&amp;V).
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. DESIGN & TECHNICAL SKILLS -->
+    <section id="design" class="py-16 reveal">
+      <div class="flex items-center gap-3 mb-8">
+        <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">02.</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Design, CAD &amp; Capabilities</h2>
+        <div class="h-px flex-1 bg-slate-300/60 dark:bg-slate-800 ml-2"></div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-6 sm:p-8 mb-6">
+        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-3">CAD &amp; Engineering Stack</h3>
+        <div class="flex flex-wrap gap-2 mb-6">
+          <span class="px-3 py-1 rounded-xl text-xs font-mono bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">SolidWorks</span>
+          <span class="px-3 py-1 rounded-xl text-xs font-mono bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">SolidWorks API / VBA</span>
+          <span class="px-3 py-1 rounded-xl text-xs font-mono bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20">Siemens NX</span>
+          <span class="px-3 py-1 rounded-xl text-xs font-mono bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20">Creo</span>
+          <span class="px-3 py-1 rounded-xl text-xs font-mono bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">Autodesk Inventor</span>
+          <span class="px-3 py-1 rounded-xl text-xs font-mono bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">AutoCAD</span>
+          <span class="px-3 py-1 rounded-xl text-xs font-mono bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">GD&amp;T (ASME Y14.5)</span>
+          <span class="px-3 py-1 rounded-xl text-xs font-mono bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">FDA 21 CFR 820 &amp; ISO 13485</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 text-sm">
+          <div class="p-4 rounded-xl bg-slate-100/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-800">
+            <div class="font-semibold text-slate-900 dark:text-white mb-1">Patient-Specific Implants &amp; PSI</div>
+            <p class="text-slate-600 dark:text-slate-400">Femoral &amp; tibial implants (including cementless porous gyroid lattice variants), resection jigs, and CT/DICOM bone segmentation.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-100/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-800">
+            <div class="font-semibold text-slate-900 dark:text-white mb-1">Jigs, Fixtures &amp; Tooling</div>
+            <p class="text-slate-600 dark:text-slate-400">CNC holding fixtures, sensor-interlocked gearbox clamping nests, press tools, plastic injection moulds, and die-casting dies.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-100/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-800">
+            <div class="font-semibold text-slate-900 dark:text-white mb-1">MGSE CAD &amp; Mechatronics</div>
+            <p class="text-slate-600 dark:text-slate-400">Mechanical Ground Support Equipment assemblies in SolidWorks integrating structural rings, trunnion brackets, shafts, fasteners, and electronics.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-100/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-800">
+            <div class="font-semibold text-slate-900 dark:text-white mb-1">CAD Automation &amp; Verification</div>
+            <p class="text-slate-600 dark:text-slate-400">SolidWorks API/VBA macros auditing interferences, slot tolerances, envelope limits, and feature states with HTML PASS/FAIL reports.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-100/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-800">
+            <div class="font-semibold text-slate-900 dark:text-white mb-1">Design Control &amp; Risk</div>
+            <p class="text-slate-600 dark:text-slate-400">DHF/DMR governance, bidirectional trace matrices, ECN/ECO/DCR change control, V&amp;V protocols, and ISO 14971 risk files.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-100/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-800">
+            <div class="font-semibold text-slate-900 dark:text-white mb-1">Target Roles</div>
+            <p class="text-slate-600 dark:text-slate-400">Product Sustaining Engineer, Medical Device CAD Design Engineer, Design Control / Quality Engineer, or Engineering Team Lead.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CASE STUDIES -->
+    <section id="case-studies" class="py-16 reveal">
+      <div class="flex items-center gap-3 mb-8">
+        <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">03.</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Flagship Engineering Case Studies</h2>
+        <div class="h-px flex-1 bg-slate-300/60 dark:bg-slate-800 ml-2"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <article class="glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono text-indigo-600 dark:text-cyan-400 mb-2">CASE STUDY 01 · SUSTAINING &amp; DCR</div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Sustaining the Cementless (Porous) Knee System &amp; DCR Campaign</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+              Led cross-functional sustaining and design change execution across CAD, Manufacturing, Process Engineering, and QA for a patient-specific cementless knee variant with 3D additive lattice structures.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300 list-disc list-inside mb-6">
+              <li>Triaged and closed <strong>571 JIRA tickets</strong> covering CAD bugs, tolerance stack-ups, and shop-floor improvements.</li>
+              <li>Consolidated fixes into <strong>4 controlled DCR releases</strong> at a ~2-week cycle cadence with zero post-release escapes.</li>
+              <li>Updated DHF design outputs, PFMEAs, inspection criteria, and CNC/additive handover files.</li>
+            </ul>
+          </div>
+          <div class="flex flex-wrap gap-3 pt-4 border-t border-slate-200/70 dark:border-slate-800">
+            <a href="Porous_Knee_Project_Yeriswamy_DV.pdf" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl gradient-bg text-white text-xs font-semibold hover:opacity-95 transition">View Deck (PDF)</a>
+            <a href="Porous_Knee_Project_Yeriswamy_DV.pptx" download class="px-4 py-2 rounded-xl bg-slate-200/80 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-semibold hover:bg-slate-300/80 dark:hover:bg-slate-700 transition">Download PPTX</a>
+          </div>
+        </article>
+
+        <article class="glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-mono text-cyan-600 dark:text-cyan-400 mb-2">CASE STUDY 02 · GOVERNANCE &amp; AUTOMATION</div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">16-Engineer Governance &amp; SolidWorks Assembly Review Macro</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+              Directed two specialized teams—Initial Process/Segmentation (9 engineers) and Implant &amp; PSI Design (7 engineers)—while automating pre-release assembly checks.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300 list-disc list-inside mb-6">
+              <li>Built a <strong>SolidWorks API/VBA review macro</strong> that opens assemblies in an isolated session and checks interferences, cutting slot tolerances, envelope limits, and feature suppression states.</li>
+              <li>Generates timestamped <strong>HTML PASS/FAIL verification reports</strong> to eliminate manual review bottlenecks and inspection fatigue.</li>
+            </ul>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-200/70 dark:border-slate-800 text-xs font-mono text-slate-500 dark:text-slate-400">
+            <span>SolidWorks API</span><span>·</span><span>VBA Automation</span><span>·</span><span>HTML Audit Logs</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. DESIGN CONTROL & QUALITY -->
+    <section id="quality" class="py-16 reveal">
+      <div class="flex items-center gap-3 mb-8">
+        <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">04.</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Design Control &amp; Quality Records</h2>
+        <div class="h-px flex-1 bg-slate-300/60 dark:bg-slate-800 ml-2"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="glass-card rounded-2xl p-6">
+          <div class="text-xs font-mono uppercase tracking-wider text-indigo-600 dark:text-cyan-400 mb-2">CAPA</div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Additive Build Envelope Exceedance</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Quarantined 99th-percentile anatomical CAD models exceeding frame limits, updated PFMEA and CAD seed bounding-box constraints, and closed under formal V&amp;V with zero non-conforming floor escapes.
           </p>
         </div>
 
-        <!-- Quick Stat Highlights -->
-        <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-4">
-          <div class="glass-card rounded-2xl p-5 flex items-center gap-4 hover:border-indigo-500/40 transition">
-            <div class="w-12 h-12 rounded-xl bg-indigo-500/15 dark:bg-indigo-500/20 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-            </div>
-            <div>
-              <div class="text-lg font-bold text-slate-900 dark:text-white">571 JIRA Tickets</div>
-              <div class="text-xs text-slate-500 dark:text-slate-400">Closed · 4 DCR Releases</div>
-            </div>
-          </div>
+        <div class="glass-card rounded-2xl p-6">
+          <div class="text-xs font-mono uppercase tracking-wider text-cyan-600 dark:text-cyan-400 mb-2">NCR &amp; REWORK</div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Surgical Jig Mating Fillet Omission</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Traced an omitted fillet during automated export to a parametric suppression state, isolated affected files, corrected the feature tree under controlled rework, and updated DHF evidence.
+          </p>
+        </div>
 
-          <div class="glass-card rounded-2xl p-5 flex items-center gap-4 hover:border-cyan-500/40 transition">
-            <div class="w-12 h-12 rounded-xl bg-cyan-500/15 dark:bg-cyan-500/20 text-cyan-600 dark:text-cyan-400 flex items-center justify-center shrink-0">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
-              </svg>
-            </div>
-            <div>
-              <div class="text-lg font-bold text-slate-900 dark:text-white">16 Engineers Led</div>
-              <div class="text-xs text-slate-500 dark:text-slate-400">2 Medical Device Teams</div>
-            </div>
-          </div>
-
-          <div class="glass-card rounded-2xl p-5 flex items-center gap-4 hover:border-indigo-500/40 transition">
-            <div class="w-12 h-12 rounded-xl bg-indigo-500/15 dark:bg-indigo-500/20 text-indigo-600 dark:text-cyan-400 flex items-center justify-center shrink-0">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-              </svg>
-            </div>
-            <div>
-              <div class="text-lg font-bold text-slate-900 dark:text-white">6+ Years Exp.</div>
-              <div class="text-xs text-slate-500 dark:text-slate-400">FDA 21 CFR 820 &amp; ISO 13485</div>
-            </div>
-          </div>
+        <div class="glass-card rounded-2xl p-6">
+          <div class="text-xs font-mono uppercase tracking-wider text-indigo-600 dark:text-cyan-400 mb-2">DEVIATION &amp; AUDITS</div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Oversized Tooling &amp; 5+ Containment Audits</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Authored traceable custom partitioning deviations for oversized surgical guides and led 5+ retrospective containment audits across 60-day production windows with 100% containment integrity.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- =========================================
-         4. SKILLS & TOOLS SECTION
-    ========================================== -->
-    <section id="skills" class="py-20 reveal">
-      <div class="flex items-center gap-3 mb-8">
-        <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">02.</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Core Skills &amp; Tools</h2>
-        <div class="h-px flex-1 bg-slate-300/60 dark:bg-slate-800 ml-2"></div>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Design & 3D CAD -->
-        <div class="glass-card rounded-2xl p-6 hover:-translate-y-1 transition-all duration-300 hover:border-indigo-500/40 md:col-span-2 lg:col-span-2">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="p-2 rounded-lg bg-indigo-500/15 text-indigo-600 dark:text-cyan-400">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900 dark:text-white">Design, 3D CAD &amp; Automation</h3>
-          </div>
-          <div class="flex flex-wrap gap-2.5">
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">SolidWorks</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20">SolidWorks API / VBA</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">Siemens NX</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">Creo (Pro-E)</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">Autodesk Inventor</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">AutoCAD</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20">GD&amp;T (ASME Y14.5)</span>
-          </div>
-        </div>
-
-        <!-- Quality & Risk -->
-        <div class="glass-card rounded-2xl p-6 hover:-translate-y-1 transition-all duration-300 hover:border-cyan-500/40">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="p-2 rounded-lg bg-cyan-500/15 text-cyan-600 dark:text-cyan-400">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900 dark:text-white">Quality &amp; Risk</h3>
-          </div>
-          <div class="flex flex-wrap gap-2.5">
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20">ISO 13485</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20">ISO 14971</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20">CAPA &amp; NCR</span>
-          </div>
-        </div>
-
-        <!-- Design Control -->
-        <div class="glass-card rounded-2xl p-6 hover:-translate-y-1 transition-all duration-300 hover:border-indigo-500/40">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="p-2 rounded-lg bg-indigo-500/15 text-indigo-600 dark:text-indigo-400">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900 dark:text-white">Design Control</h3>
-          </div>
-          <div class="flex flex-wrap gap-2.5">
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">21 CFR 820.30</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">DHF / DMR</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">ECR / ECO / DCR</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">V&amp;V / TMV</span>
-          </div>
-        </div>
-
-        <!-- Systems & Tools -->
-        <div class="glass-card rounded-2xl p-6 hover:-translate-y-1 transition-all duration-300 hover:border-cyan-500/40">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="p-2 rounded-lg bg-cyan-500/15 text-cyan-600 dark:text-cyan-400">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" />
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900 dark:text-white">Workflow Tools</h3>
-          </div>
-          <div class="flex flex-wrap gap-2.5">
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">JIRA</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">Camstar</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">Smartsheet</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700">TMS eQMS</span>
-          </div>
-        </div>
-
-        <!-- Core Strengths -->
-        <div class="glass-card rounded-2xl p-6 hover:-translate-y-1 transition-all duration-300 hover:border-indigo-500/40">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="p-2 rounded-lg bg-indigo-500/15 text-indigo-600 dark:text-indigo-400">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900 dark:text-white">Core Strengths</h3>
-          </div>
-          <div class="flex flex-wrap gap-2.5">
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">Team Leadership</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">Root Cause Analysis</span>
-            <span class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">PFMEA / DFMEA</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================
-         5. FEATURED PROJECTS SECTION (Exact 3-Col Card Grid)
-    ========================================== -->
-    <section id="projects" class="py-20 reveal">
-      <div class="flex items-center gap-3 mb-8">
-        <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">03.</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Featured Projects</h2>
-        <div class="h-px flex-1 bg-slate-300/60 dark:bg-slate-800 ml-2"></div>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <!-- Project 1: Porous Knee DCR -->
-        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between group hover:-translate-y-2 transition-all duration-300 hover:border-indigo-500/40 hover:shadow-xl hover:shadow-indigo-500/10">
-          <div>
-            <div class="flex items-center justify-between mb-5">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500/20 to-cyan-500/20 text-indigo-600 dark:text-cyan-400 flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                </svg>
-              </div>
-              <span class="text-xs font-mono text-slate-500 dark:text-slate-400">Sustaining · DCR</span>
-            </div>
-
-            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-indigo-600 dark:group-hover:text-cyan-400 transition-colors">
-              Cementless (Porous) Knee DCR Campaign
-            </h3>
-            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
-              Led cross-functional sustaining engineering across CAD, Manufacturing, Process, and QA—resolving 571 JIRA bug and improvement suggestion tickets into 4 controlled DCR releases (~2-week cadence) with zero post-release escapes and updated DHF records.
-            </p>
-          </div>
-
-          <div>
-            <div class="flex flex-wrap gap-1.5 mb-6">
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">571 JIRA</span>
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">4 DCRs</span>
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">DHF</span>
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">PFMEA</span>
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">ISO 13485</span>
-            </div>
-
-            <div class="flex items-center gap-3 pt-4 border-t border-slate-200/70 dark:border-slate-800">
-              <a href="Porous_Knee_Project_Yeriswamy_DV.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 rounded-lg gradient-bg text-white text-xs font-semibold text-center hover:opacity-90 transition">
-                View PDF
-              </a>
-              <a href="Porous_Knee_Project_Yeriswamy_DV.pptx" download class="flex-1 py-2 px-3 rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-semibold text-center hover:bg-slate-300/80 dark:hover:bg-slate-700 transition">
-                PPTX Deck
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 2: SolidWorks Macro -->
-        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between group hover:-translate-y-2 transition-all duration-300 hover:border-cyan-500/40 hover:shadow-xl hover:shadow-cyan-500/10">
-          <div>
-            <div class="flex items-center justify-between mb-5">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-cyan-500/20 to-indigo-500/20 text-cyan-600 dark:text-cyan-400 flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-                </svg>
-              </div>
-              <span class="text-xs font-mono text-slate-500 dark:text-slate-400">CAD Automation</span>
-            </div>
-
-            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-indigo-600 dark:group-hover:text-cyan-400 transition-colors">
-              SolidWorks Assembly Review Macro
-            </h3>
-            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
-              Built and deployed an automated SolidWorks review macro across a 16-engineer team. It loads patient assemblies in an isolated session, audits interferences, cutting slot tolerances, boundary limits, and feature suppression states, and generates timestamped HTML PASS/FAIL reports.
-            </p>
-          </div>
-
-          <div>
-            <div class="flex flex-wrap gap-1.5 mb-6">
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">SolidWorks API</span>
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">VBA</span>
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">HTML Reports</span>
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">16 Engineers</span>
-            </div>
-
-            <div class="flex items-center gap-3 pt-4 border-t border-slate-200/70 dark:border-slate-800">
-              <a href="https://yeriswamydv.github.io/" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 rounded-lg gradient-bg text-white text-xs font-semibold text-center hover:opacity-90 transition">
-                Portfolio Hub
-              </a>
-              <a href="#contact" class="flex-1 py-2 px-3 rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-semibold text-center hover:bg-slate-300/80 dark:hover:bg-slate-700 transition">
-                Ask About It
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 3: MGSE CAD & Mechatronics -->
-        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between group hover:-translate-y-2 transition-all duration-300 hover:border-indigo-500/40 hover:shadow-xl hover:shadow-indigo-500/10">
-          <div>
-            <div class="flex items-center justify-between mb-5">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500/20 to-cyan-500/20 text-indigo-600 dark:text-cyan-400 flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
-                </svg>
-              </div>
-              <span class="text-xs font-mono text-slate-500 dark:text-slate-400">3D CAD · Tooling</span>
-            </div>
-
-            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-indigo-600 dark:group-hover:text-cyan-400 transition-colors">
-              MGSE CAD Assembly &amp; Mechatronics
-            </h3>
-            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
-              Mechanical Ground Support Equipment (MGSE) assembly and mechatronics design in SolidWorks—modeling structural rings, trunnion bearing brackets, shafts, fasteners, and integrated electronics with full manufacturing readiness.
-            </p>
-          </div>
-
-          <div>
-            <div class="flex flex-wrap gap-1.5 mb-6">
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">SolidWorks</span>
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">GD&amp;T</span>
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">Mechatronics</span>
-              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md bg-slate-200/70 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300">Assemblies</span>
-            </div>
-
-            <div class="flex items-center gap-3 pt-4 border-t border-slate-200/70 dark:border-slate-800">
-              <a href="https://yeriswamydv.github.io/" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 rounded-lg gradient-bg text-white text-xs font-semibold text-center hover:opacity-90 transition">
-                View Portfolio
-              </a>
-              <a href="#contact" class="flex-1 py-2 px-3 rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-semibold text-center hover:bg-slate-300/80 dark:hover:bg-slate-700 transition">
-                Get in Touch
-              </a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- =========================================
-         6. EXPERIENCE TIMELINE SECTION
-    ========================================== -->
-    <section id="experience" class="py-20 reveal">
+    <!-- 7. EXPERIENCE TIMELINE -->
+    <section id="experience" class="py-16 reveal">
       <div class="flex items-center gap-3 mb-10">
-        <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">04.</span>
+        <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">05.</span>
         <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Professional Experience</h2>
         <div class="h-px flex-1 bg-slate-300/60 dark:bg-slate-800 ml-2"></div>
       </div>
 
-      <div class="relative border-l-2 border-indigo-500/30 dark:border-slate-700 ml-3 sm:ml-6 space-y-8">
-        <!-- Item 1 -->
+      <div class="relative border-l-2 border-indigo-500/30 dark:border-slate-700 ml-3 sm:ml-6 space-y-7">
         <div class="relative pl-8 sm:pl-10">
           <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full gradient-bg ring-4 ring-slate-50 dark:ring-slate-950"></span>
-          <div class="glass-card rounded-2xl p-6 hover:border-indigo-500/40 transition">
+          <div class="glass-card rounded-2xl p-6">
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
               <div>
-                <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Product Sustaining Engineer &amp; Team Lead</h3>
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Product Sustaining Engineer</h3>
                 <p class="text-sm font-medium text-indigo-600 dark:text-cyan-400">Conformis India LLP (acquired by restor3d)</p>
               </div>
-              <span class="inline-flex self-start sm:self-auto px-3 py-1 rounded-full text-xs font-mono bg-indigo-500/10 text-indigo-700 dark:text-cyan-300 border border-indigo-500/20">
-                Feb 2024 – Present
-              </span>
+              <span class="inline-flex self-start sm:self-auto px-3 py-1 rounded-full text-xs font-mono bg-indigo-500/10 text-indigo-700 dark:text-cyan-300 border border-indigo-500/20">Feb 2024 – Present</span>
             </div>
-            <ul class="space-y-2 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc list-inside leading-relaxed">
-              <li>Closed 571 JIRA bug and improvement suggestion tickets and executed 4 controlled DCR releases across CAD, Manufacturing, Process, and QA.</li>
-              <li>Direct 16 engineers across Initial Process/Segmentation (9) and Implant &amp; PSI Design (7); awarded restor3d Certificate of Recognition (2024).</li>
-              <li>Lead ECR/ECO/DCR change control, DHF/DMR remediation, CAPA/NCR investigations, V&amp;V review, and ISO 14971 risk files under 21 CFR 820.30 &amp; ISO 13485.</li>
+            <ul class="space-y-1.5 text-sm text-slate-600 dark:text-slate-300 list-disc list-inside">
+              <li>Closed 571 JIRA tickets and executed 4 controlled DCR releases across CAD, Manufacturing, Process, and QA.</li>
+              <li>Lead 16 engineers across Initial Process/Segmentation (9) and Implant &amp; PSI Design (7); awarded restor3d Certificate of Recognition (2024).</li>
+              <li>Own ECR/ECO/DCR change reviews, DHF/DMR remediation, V&amp;V review, and ISO 14971 DFMEA/PFMEA risk management under 21 CFR 820.30, ISO 13485, and EU MDR Annex II.</li>
             </ul>
           </div>
         </div>
 
-        <!-- Item 2 -->
         <div class="relative pl-8 sm:pl-10">
           <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-cyan-500 ring-4 ring-slate-50 dark:ring-slate-950"></span>
-          <div class="glass-card rounded-2xl p-6 hover:border-cyan-500/40 transition">
+          <div class="glass-card rounded-2xl p-6">
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
               <div>
                 <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Team Lead, Product Design &amp; Quality</h3>
                 <p class="text-sm font-medium text-indigo-600 dark:text-cyan-400">Conformis India LLP</p>
               </div>
-              <span class="inline-flex self-start sm:self-auto px-3 py-1 rounded-full text-xs font-mono bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20">
-                Apr 2022 – Jan 2024
-              </span>
+              <span class="inline-flex self-start sm:self-auto px-3 py-1 rounded-full text-xs font-mono bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20">Apr 2022 – Jan 2024</span>
             </div>
-            <ul class="space-y-2 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc list-inside leading-relaxed">
-              <li>Directed a 12-member engineering team in anatomical 3D modeling, custom knee/hip implant variants, and high-precision PSI cutting guides.</li>
-              <li>Reviewed 100% of SolidWorks CAD deliverables against design inputs, resection boundaries, and additive frame limits.</li>
+            <ul class="space-y-1.5 text-sm text-slate-600 dark:text-slate-300 list-disc list-inside">
+              <li>Directed a 12-member team covering anatomical 3D modeling, custom knee/hip implant variants, and PSI cutting guides in SolidWorks.</li>
+              <li>Reviewed 100% of CAD deliverables against anatomical clearance, resection boundaries, and tooling/additive frame limits.</li>
             </ul>
           </div>
         </div>
 
-        <!-- Item 3 -->
         <div class="relative pl-8 sm:pl-10">
           <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-indigo-400 ring-4 ring-slate-50 dark:ring-slate-950"></span>
-          <div class="glass-card rounded-2xl p-6 hover:border-indigo-500/40 transition">
+          <div class="glass-card rounded-2xl p-6">
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
               <div>
                 <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">CAD &amp; Quality Engineer, Segmentation &amp; Design</h3>
                 <p class="text-sm font-medium text-indigo-600 dark:text-cyan-400">Conformis India LLP</p>
               </div>
-              <span class="inline-flex self-start sm:self-auto px-3 py-1 rounded-full text-xs font-mono bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-                Aug 2021 – Mar 2022
-              </span>
+              <span class="inline-flex self-start sm:self-auto px-3 py-1 rounded-full text-xs font-mono bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Aug 2021 – Mar 2022</span>
             </div>
-            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-              Executed 3D anatomical surface reconstruction (STL/Parasolid) from DICOM CT datasets, established mechanical axes/reference planes, and performed parametric cutting-guide modeling under ISO 13485 SOPs.
+            <p class="text-sm text-slate-600 dark:text-slate-300">
+              Reconstructed 3D anatomical models (STL/Parasolid) from DICOM CT datasets, established mechanical axes/reference planes, and performed parametric cutting-guide modeling and geometric verification.
             </p>
           </div>
         </div>
 
-        <!-- Item 4 -->
+        <div class="relative pl-8 sm:pl-10">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 ring-4 ring-slate-50 dark:ring-slate-950"></span>
+          <div class="glass-card rounded-2xl p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
+              <div>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Career Break: Family Care</h3>
+              </div>
+              <span class="inline-flex self-start sm:self-auto px-3 py-1 rounded-full text-xs font-mono bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Aug 2019 – Aug 2021</span>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-400">
+              Dedicated full-time attention to personal family health commitments while maintaining ongoing study in CAD tools, precision tooling, and medical device quality systems.
+            </p>
+          </div>
+        </div>
+
         <div class="relative pl-8 sm:pl-10">
           <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-cyan-400 ring-4 ring-slate-50 dark:ring-slate-950"></span>
-          <div class="glass-card rounded-2xl p-6 hover:border-cyan-500/40 transition">
+          <div class="glass-card rounded-2xl p-6">
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
               <div>
                 <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Mechanical CAD Design Engineer</h3>
                 <p class="text-sm font-medium text-indigo-600 dark:text-cyan-400">L&amp;T Technology Services (via nfolks Software Technologies)</p>
               </div>
-              <span class="inline-flex self-start sm:self-auto px-3 py-1 rounded-full text-xs font-mono bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-                Jul 2018 – Aug 2019
-              </span>
+              <span class="inline-flex self-start sm:self-auto px-3 py-1 rounded-full text-xs font-mono bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Jul 2018 – Aug 2019</span>
             </div>
-            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-              Engineered patient-specific femoral/tibial resection jigs and positioning guides with ASME Y14.5 GD&amp;T drawings, benchtop validation support, and DHF documentation.
+            <p class="text-sm text-slate-600 dark:text-slate-300">
+              Engineered patient-specific femoral/tibial resection jigs, positioning guides, and tooling assemblies with ASME Y14.5 GD&amp;T drawings, benchtop validation support, and DHF documentation.
             </p>
           </div>
         </div>
 
-        <!-- Item 5 -->
         <div class="relative pl-8 sm:pl-10">
           <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-50 dark:ring-slate-950"></span>
-          <div class="glass-card rounded-2xl p-6 hover:border-indigo-500/40 transition">
+          <div class="glass-card rounded-2xl p-6">
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
               <div>
                 <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Tool Room &amp; Quality Control Trainee</h3>
                 <p class="text-sm font-medium text-indigo-600 dark:text-cyan-400">Rane Madras Pvt. Ltd</p>
               </div>
-              <span class="inline-flex self-start sm:self-auto px-3 py-1 rounded-full text-xs font-mono bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-                Jul 2017 – Jul 2018
-              </span>
+              <span class="inline-flex self-start sm:self-auto px-3 py-1 rounded-full text-xs font-mono bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Jul 2017 – Jul 2018</span>
             </div>
-            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-              High-precision tooling work in the tool room—building jigs, fixtures, and a sensored CNC fixture to hold gearboxes—along with production-line QC verification and approval using a profile projector and precision metrology instruments.
+            <p class="text-sm text-slate-600 dark:text-slate-300">
+              Built jigs, fixtures, and a pneumatic/hydraulic sensor-interlocked CNC fixture for steering gearboxes in the precision tool room; performed production-line QC inspections using a profile projector and precision metrology gauges.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =========================================
-         7. EDUCATION & CERTIFICATIONS SECTION
-    ========================================== -->
-    <section id="education" class="py-20 reveal">
+    <!-- 8. CERTIFICATIONS & EDUCATION -->
+    <section id="certs" class="py-16 reveal">
       <div class="flex items-center gap-3 mb-8">
-        <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">05.</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Education &amp; Certifications</h2>
+        <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">06.</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Certifications &amp; Education</h2>
         <div class="h-px flex-1 bg-slate-300/60 dark:bg-slate-800 ml-2"></div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <!-- Education Column -->
-        <div class="glass-card rounded-2xl p-6 sm:p-8">
-          <div class="flex items-center gap-3 mb-6">
-            <div class="p-2.5 rounded-xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-400">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
-              </svg>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 glass-card rounded-2xl p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Certifications &amp; Recognition</h3>
+          <div class="divide-y divide-slate-200/70 dark:divide-slate-800 text-sm">
+            <div class="py-3 flex items-center justify-between gap-3">
+              <span>Medical Device Design &amp; Development Control (ISO 13485), Udemy · Aug 2026</span>
+              <a href="https://ude.my/UC-e9c8aa51-e036-41c9-8c7a-6549442ca5e9" target="_blank" rel="noopener noreferrer" class="text-indigo-600 dark:text-cyan-400 underline shrink-0">Certificate</a>
             </div>
-            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Education</h3>
-          </div>
-
-          <div class="space-y-6">
-            <div class="border-l-2 border-indigo-500/40 pl-4">
-              <h4 class="font-bold text-slate-900 dark:text-white">Diploma in Tool and Die Making (4-year)</h4>
-              <p class="text-sm text-indigo-600 dark:text-cyan-400 font-medium mt-0.5">Government Tool Room &amp; Training Centre (GTTC), Hospet</p>
-              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1.5 font-mono">2014 – 2018</div>
+            <div class="py-3 flex items-center justify-between gap-3">
+              <span>Quality Management, Great Learning · Jan 2026</span>
+              <a href="https://www.mygreatlearning.com/certificate/EHZRPZUG" target="_blank" rel="noopener noreferrer" class="text-indigo-600 dark:text-cyan-400 underline shrink-0">Certificate</a>
             </div>
-
-            <div class="border-l-2 border-cyan-500/40 pl-4">
-              <h4 class="font-bold text-slate-900 dark:text-white">BBA in Data Analytics (Online)</h4>
-              <p class="text-sm text-indigo-600 dark:text-cyan-400 font-medium mt-0.5">Manipal University Jaipur</p>
-              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1.5 font-mono">Continuing</div>
+            <div class="py-3 flex items-center justify-between gap-3">
+              <span>Project Management 101, Simplilearn SkillUP · Jul 2025</span>
+              <button type="button" data-c="pm" class="vc text-indigo-600 dark:text-cyan-400 underline cursor-pointer shrink-0">View Cert</button>
             </div>
-
-            <div class="p-3.5 rounded-xl bg-slate-200/40 dark:bg-slate-800/50 border border-slate-300/40 dark:border-slate-700/50 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-              <strong class="text-slate-900 dark:text-white">Professional Equivalence:</strong> Backed by 6+ years of specialized corporate medical device engineering under US FDA 21 CFR Part 820 and ISO 13485 frameworks.
+            <div class="py-3 flex items-center justify-between gap-3">
+              <span>ISO 14971 Risk Management for Medical Devices, Udemy</span>
+              <span class="px-2.5 py-0.5 rounded-md text-xs font-mono bg-indigo-500/15 text-indigo-600 dark:text-cyan-300 shrink-0">In progress</span>
+            </div>
+            <div class="py-3 flex items-center justify-between gap-3">
+              <span>Master Medical Devices Regulatory Affairs, Udemy</span>
+              <span class="px-2.5 py-0.5 rounded-md text-xs font-mono bg-indigo-500/15 text-indigo-600 dark:text-cyan-300 shrink-0">In progress</span>
+            </div>
+            <div class="py-3 flex items-center justify-between gap-3">
+              <span>Total Productive Maintenance (L&amp;T) · Feb 2019</span>
+              <button type="button" data-c="tpm" class="vc text-indigo-600 dark:text-cyan-400 underline cursor-pointer shrink-0">View Cert</button>
+            </div>
+            <div class="py-3 flex items-center justify-between gap-3">
+              <span>Information Security Management System (L&amp;T) · Jan 2019</span>
+              <button type="button" data-c="isms" class="vc text-indigo-600 dark:text-cyan-400 underline cursor-pointer shrink-0">View Cert</button>
+            </div>
+            <div class="py-3 flex items-center justify-between gap-3">
+              <span>Certificate of Recognition (restor3d) · Oct 2024</span>
+              <button type="button" data-c="rec" class="vc text-indigo-600 dark:text-cyan-400 underline cursor-pointer shrink-0">View Cert</button>
+            </div>
+            <div class="py-3 flex items-center justify-between gap-3">
+              <span>Security Awareness Training (5 courses, KnowBe4) · Apr 2022</span>
+              <button type="button" data-c="kb" class="vc text-indigo-600 dark:text-cyan-400 underline cursor-pointer shrink-0">View Certs</button>
             </div>
           </div>
         </div>
 
-        <!-- Certifications Column -->
-        <div class="glass-card rounded-2xl p-6 sm:p-8">
-          <div class="flex items-center gap-3 mb-6">
-            <div class="p-2.5 rounded-xl bg-cyan-500/15 text-cyan-600 dark:text-cyan-400">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-              </svg>
+        <div class="lg:col-span-5 space-y-6">
+          <div class="glass-card rounded-2xl p-6 sm:p-8">
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Education</h3>
+            <div class="space-y-4 text-sm">
+              <div>
+                <div class="font-bold text-slate-900 dark:text-white">Diploma in Tool and Die Making (4-year)</div>
+                <div class="text-indigo-600 dark:text-cyan-400 font-medium">GTTC, Hospet · 2014 – 2018</div>
+                <p class="text-slate-600 dark:text-slate-400 mt-1">Precision tooling, press tools, plastic moulds, die casting, metrology, and applied manufacturing.</p>
+              </div>
+              <div class="pt-3 border-t border-slate-200/70 dark:border-slate-800">
+                <div class="font-bold text-slate-900 dark:text-white">Online BBA (Data Analytics)</div>
+                <div class="text-slate-500 dark:text-slate-400">Manipal University Jaipur (Continuing)</div>
+              </div>
+              <div class="pt-3 border-t border-slate-200/70 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                <strong class="text-slate-900 dark:text-white">Professional Equivalence:</strong> Backed by 6+ years of specialized corporate medical device engineering under US FDA 21 CFR Part 820 and ISO 13485 frameworks.
+              </div>
             </div>
-            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Certifications</h3>
           </div>
 
-          <ul class="space-y-3 text-sm">
-            <li class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-200/40 dark:bg-slate-800/50 border border-slate-300/40 dark:border-slate-700/50">
-              <span>ISO 13485 Design Control · Udemy (2026)</span>
-              <a href="https://ude.my/UC-e9c8aa51-e036-41c9-8c7a-6549442ca5e9" target="_blank" rel="noopener noreferrer" class="text-indigo-600 dark:text-cyan-400 underline text-xs shrink-0">View</a>
-            </li>
-            <li class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-200/40 dark:bg-slate-800/50 border border-slate-300/40 dark:border-slate-700/50">
-              <span>Quality Management · Great Learning (2026)</span>
-              <a href="https://www.mygreatlearning.com/certificate/EHZRPZUG" target="_blank" rel="noopener noreferrer" class="text-indigo-600 dark:text-cyan-400 underline text-xs shrink-0">View</a>
-            </li>
-            <li class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-200/40 dark:bg-slate-800/50 border border-slate-300/40 dark:border-slate-700/50">
-              <span>Project Management 101 · Simplilearn</span>
-              <button type="button" data-c="pm" class="vc text-indigo-600 dark:text-cyan-400 underline text-xs cursor-pointer shrink-0">View</button>
-            </li>
-            <li class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-200/40 dark:bg-slate-800/50 border border-slate-300/40 dark:border-slate-700/50">
-              <span>Certificate of Recognition · restor3d (2024)</span>
-              <button type="button" data-c="rec" class="vc text-indigo-600 dark:text-cyan-400 underline text-xs cursor-pointer shrink-0">View</button>
-            </li>
-            <li class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-200/40 dark:bg-slate-800/50 border border-slate-300/40 dark:border-slate-700/50">
-              <span>TPM &amp; ISMS · L&amp;T Technology Services</span>
-              <div class="flex gap-2 text-xs shrink-0">
-                <button type="button" data-c="tpm" class="vc text-indigo-600 dark:text-cyan-400 underline cursor-pointer">TPM</button>
-                <button type="button" data-c="isms" class="vc text-indigo-600 dark:text-cyan-400 underline cursor-pointer">ISMS</button>
-              </div>
-            </li>
-          </ul>
+          <div class="glass-card rounded-2xl p-6 sm:p-8">
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-3">Languages</h3>
+            <div class="flex flex-wrap gap-2 text-xs font-mono">
+              <span class="px-3 py-1.5 rounded-xl bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200">English (Professional)</span>
+              <span class="px-3 py-1.5 rounded-xl bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Kannada (Native)</span>
+              <span class="px-3 py-1.5 rounded-xl bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Telugu (Fluent)</span>
+              <span class="px-3 py-1.5 rounded-xl bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Hindi (Fluent)</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- =========================================
-         8. CONTACT SECTION
-    ========================================== -->
-    <section id="contact" class="py-20 reveal">
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="py-16 reveal">
       <div class="flex items-center gap-3 mb-8">
-        <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">06.</span>
+        <span class="text-indigo-600 dark:text-cyan-400 font-mono text-sm font-semibold">07.</span>
         <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Get In Touch</h2>
         <div class="h-px flex-1 bg-slate-300/60 dark:bg-slate-800 ml-2"></div>
       </div>
 
       <div class="glass-card rounded-2xl p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-2 gap-10">
-        <!-- Direct Contact Info -->
         <div class="flex flex-col justify-between">
           <div>
-            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">Let's build something reliable together.</h3>
-            <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-8">
-              Open to Product Sustaining, Medical Device CAD Design, Design Control, and Quality roles across India and international relocation (Europe, UK, Australia, New Zealand, Canada, Singapore, Malaysia).
+            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-3">Let's connect on engineering &amp; sustaining roles.</h3>
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+              Open to roles across India and international relocation opportunities (Europe, UK, Australia, New Zealand, Canada, Singapore, Malaysia) with employer visa sponsorship outside India.
             </p>
-
-            <div class="space-y-4">
-              <a href="mailto:yerriswamydys18@gmail.com" class="flex items-center gap-4 p-3.5 rounded-xl bg-slate-200/50 dark:bg-slate-800/60 hover:border-indigo-500/40 border border-transparent transition group">
-                <div class="w-10 h-10 rounded-lg bg-indigo-500/15 text-indigo-600 dark:text-cyan-400 flex items-center justify-center shrink-0">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                  </svg>
-                </div>
-                <div class="min-w-0">
-                  <div class="text-xs text-slate-500 dark:text-slate-400">Email</div>
-                  <div class="text-sm sm:text-base font-medium text-slate-900 dark:text-white truncate group-hover:text-indigo-600 dark:group-hover:text-cyan-400 transition">yerriswamydys18@gmail.com</div>
-                </div>
-              </a>
-
-              <a href="https://wa.me/917022556720" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-3.5 rounded-xl bg-slate-200/50 dark:bg-slate-800/60 hover:border-cyan-500/40 border border-transparent transition group">
-                <div class="w-10 h-10 rounded-lg bg-cyan-500/15 text-cyan-600 dark:text-cyan-400 flex items-center justify-center shrink-0">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                  </svg>
-                </div>
-                <div>
-                  <div class="text-xs text-slate-500 dark:text-slate-400">WhatsApp / Phone</div>
-                  <div class="text-sm sm:text-base font-medium text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-cyan-400 transition">+91 70225 56720</div>
-                </div>
-              </a>
-
-              <a href="https://www.linkedin.com/in/yeriswamy-dv-b40993158" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-3.5 rounded-xl bg-slate-200/50 dark:bg-slate-800/60 hover:border-indigo-500/40 border border-transparent transition group">
-                <div class="w-10 h-10 rounded-lg bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
-                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                  </svg>
-                </div>
-                <div class="min-w-0">
-                  <div class="text-xs text-slate-500 dark:text-slate-400">LinkedIn</div>
-                  <div class="text-sm sm:text-base font-medium text-slate-900 dark:text-white truncate group-hover:text-indigo-600 dark:group-hover:text-cyan-400 transition">linkedin.com/in/yeriswamy-dv-b40993158</div>
-                </div>
-              </a>
+            <div class="space-y-3 text-sm">
+              <div><span class="text-slate-500 dark:text-slate-400">Email:</span> <a href="mailto:yerriswamydys18@gmail.com" class="font-semibold text-indigo-600 dark:text-cyan-400 underline">yerriswamydys18@gmail.com</a></div>
+              <div><span class="text-slate-500 dark:text-slate-400">WhatsApp / Phone:</span> <a href="https://wa.me/917022556720" target="_blank" rel="noopener noreferrer" class="font-mono font-semibold text-slate-800 dark:text-slate-200">+91 70225 56720</a> · <a href="tel:+918660524595" class="font-mono font-semibold text-slate-800 dark:text-slate-200">+91 86605 24595</a></div>
+              <div><span class="text-slate-500 dark:text-slate-400">Location:</span> <span class="font-medium text-slate-800 dark:text-slate-200">Hyderabad, Telangana, India</span></div>
             </div>
           </div>
         </div>
 
-        <!-- Client-side Message Form -->
         <form id="contact-form" class="space-y-4">
           <div>
             <label for="name" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Your Name</label>
-            <input type="text" id="name" required placeholder="John Doe" class="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-slate-900/70 border border-slate-300/70 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/60 transition" />
+            <input type="text" id="name" required placeholder="Alex Morgan" class="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-slate-900/70 border border-slate-300/70 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/60 transition" />
           </div>
-
           <div>
             <label for="email" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Your Email</label>
-            <input type="email" id="email" required placeholder="john@example.com" class="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-slate-900/70 border border-slate-300/70 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/60 transition" />
+            <input type="email" id="email" required placeholder="alex@company.com" class="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-slate-900/70 border border-slate-300/70 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/60 transition" />
           </div>
-
           <div>
             <label for="message" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Message</label>
-            <textarea id="message" rows="4" required placeholder="Hi Yeriswamy, I'd love to discuss an opportunity..." class="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-slate-900/70 border border-slate-300/70 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/60 transition resize-none"></textarea>
+            <textarea id="message" rows="4" required placeholder="Hi Yeriswamy, I'd love to connect regarding a role..." class="w-full px-4 py-3 rounded-xl bg-slate-100/80 dark:bg-slate-900/70 border border-slate-300/70 dark:border-slate-700 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/60 transition resize-none"></textarea>
           </div>
-
           <button type="submit" class="w-full py-3.5 rounded-xl gradient-bg text-white font-semibold text-sm sm:text-base shadow-lg shadow-indigo-500/20 hover:opacity-95 hover:-translate-y-0.5 transition-all cursor-pointer">
             Send Message
           </button>
@@ -799,14 +646,13 @@
 
   </main>
 
-  <!-- Footer -->
   <footer class="border-t border-slate-200/70 dark:border-slate-800/80 py-8 mt-10">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
-      <div>© <span id="year"></span> <span class="font-semibold text-slate-800 dark:text-slate-200">Yeriswamy D V</span>. All rights reserved. Hyderabad, India.</div>
+      <div>© <span id="year"></span> <span class="font-semibold text-slate-800 dark:text-slate-200">Yeriswamy D V</span>. General project overview; no confidential company data shown. Last updated December 2026.</div>
       <div class="flex items-center gap-4">
-        <a href="mailto:yerriswamydys18@gmail.com" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition">Email</a>
-        <a href="tel:+917022556720" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition">Phone</a>
+        <a href="https://yeriswamydv.github.io/" target="_blank" rel="noopener noreferrer" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition">Portfolio</a>
         <a href="https://www.linkedin.com/in/yeriswamy-dv-b40993158" target="_blank" rel="noopener noreferrer" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition">LinkedIn</a>
+        <a href="mailto:yerriswamydys18@gmail.com" class="hover:text-indigo-600 dark:hover:text-cyan-400 transition">Email</a>
       </div>
     </div>
   </footer>
@@ -825,7 +671,6 @@
     </div>
   </div>
 
-  <!-- Interactive JavaScript -->
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -849,22 +694,20 @@
       link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
     });
 
-    const revealElements = document.querySelectorAll('.reveal');
-    const revealObserver = new IntersectionObserver((entries, observer) => {
+    const revealObserver = new IntersectionObserver((entries, obs) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('active');
-          observer.unobserve(entry.target);
+          obs.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    revealElements.forEach(el => revealObserver.observe(el));
+    }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
     let toastTimeout;
     function showToast(message) {
       const toast = document.getElementById('toast');
-      const toastMessage = document.getElementById('toast-message');
-      toastMessage.textContent = message;
+      document.getElementById('toast-message').textContent = message;
       toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
       toast.classList.add('translate-y-0', 'opacity-100');
       clearTimeout(toastTimeout);
@@ -877,7 +720,7 @@
     document.getElementById('contact-form').addEventListener('submit', (e) => {
       e.preventDefault();
       const name = document.getElementById('name').value.trim();
-      showToast(`Thanks, ${name || 'there'}! Your message has been received. You can also email yerriswamydys18@gmail.com directly.`);
+      showToast(`Thanks, ${name || 'there'}! Reach out directly at yerriswamydys18@gmail.com or via LinkedIn.`);
       e.target.reset();
     });
   </script>
